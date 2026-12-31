@@ -1,0 +1,19 @@
+# Keep all local data private by default, including OAuth files, .env,
+# spreadsheets, export archives, overrides, screenshots and backups.
+/*
+/data/
+/.venv/
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/project_paths.py
+!/blogger_auth.py
+!/blogger_html.py
+!/migrate_blogger.py
+!/migrate_pastebin.py
+!/verify_blogger.py
+!/test_blogger_auth.py
+!/test_blogger_html.py
+!/test_migrate_blogger.py
+!/test_migrate_pastebin.py
+!/test_verify_blogger.py
